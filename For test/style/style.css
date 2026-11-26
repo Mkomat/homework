@@ -1,0 +1,22 @@
+
+table{
+    border-spacing: 0px;
+    border-collapse:collapse ;
+    margin-bottom: 5px;
+    font-family: sans-serif;
+}
+
+td,
+th,
+caption{
+    padding: 3px;
+    border: 1px solid #000;
+}
+
+caption{
+    font-weight: 600; ;
+    border-bottom: none;
+}
+.weekends{
+    color: red
+}
