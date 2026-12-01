@@ -24,7 +24,7 @@ label{
 .message{
     max-width:150px;
     max-height:100px;
-    min-height:30px;
+    min-height:55px;
     resize: vertical;
 }
 .checkbox{
