@@ -1,0 +1,35 @@
+body{
+    font-family: sans-serif;
+    font-size: large ;
+}
+.form{
+    width: 400px;
+    height: 600px;
+    margin:20px ;
+}
+.fieldset{
+    border: solid #7e7c7c;
+    border-width:5px ;
+    border-radius: 15px;
+}
+label{
+    display:block;
+    margin:5px
+}
+.input,.message {
+    border:2px solid #7e7c7c;
+    border-radius:5px;
+    display:block;
+}
+.message{
+    max-width:150px;
+    max-height:100px;
+    resize: vertical;
+}
+.checkbox{
+    cursor: pointer;
+    display: inline-block
+}
+.button{
+    cursor: pointer;
+}
