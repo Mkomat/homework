@@ -1,0 +1,17 @@
+body{
+    font-family: sans-serif
+}
+.fieldset{
+    border-width:5px ;
+    border-radius: 15px;
+}
+.message{
+    max-width:150px;
+    max-height:100px;
+}
+.checkbox{
+    cursor: pointer;
+}
+.button{
+    cursor: pointer;
+}
